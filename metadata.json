@@ -1,0 +1,6 @@
+{
+  "name": "EnerVision AI",
+  "description": "AI energy optimization for commercial buildings using weather, satellite data, and tariff-aware HVAC recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
